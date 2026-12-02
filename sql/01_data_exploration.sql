@@ -3,6 +3,7 @@
 
 SET search_path TO withdrawal_risk;
 
+
 -- 1. Проверяем количество записей в каждой таблице
 SELECT 'users' AS table_name, COUNT(*) AS row_count
 FROM users
